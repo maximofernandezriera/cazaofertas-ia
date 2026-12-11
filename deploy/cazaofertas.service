@@ -1,0 +1,10 @@
+[Unit]
+Description=CazaOfertas IA: vigilante de ofertas (una ejecución)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/cazaofertas-ia
+# Con Ollama local:  ExecStart=/usr/bin/python3 -m cazaofertas --ollama llama3.2 ...
+Environment=PYTHONPATH=src
+ExecStart=/usr/bin/python3 -m cazaofertas --offline --estado %h/.local/share/cazaofertas/estado.json --log-avisos %h/.local/share/cazaofertas/avisos.log

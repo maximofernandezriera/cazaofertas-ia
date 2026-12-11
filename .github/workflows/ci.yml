@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+
+jobs:
+  solucion:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: El esqueleto del alumnado está sincronizado con la solución
+        run: python herramientas/generar_alumno.py --check
+      - name: Tests contra la solución de referencia
+        run: CAZA_SOLUCION=1 python -m unittest discover -s tests -t .
+      - name: El esqueleto NO pasa los tests (el reto no viene resuelto)
+        run: "! python -m unittest tests.test_m0_m1_clasico_precios.Mision1Precios"

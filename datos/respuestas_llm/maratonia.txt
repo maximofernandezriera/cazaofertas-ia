@@ -1,0 +1,40 @@
+<think>
+La página es una tabla. Cada fila es un producto. Pegasus está agotado.
+</think>
+[
+  {
+    "nombre": "Gel-Nimbus 26 - ASICS",
+    "precio_actual": "149,90 €",
+    "precio_anterior": "219,95 €",
+    "disponible": true,
+    "url": "/zapas/nimbus26"
+  },
+  {
+    "nombre": "Ghost 16 (Brooks)",
+    "precio_actual": "129,90 €",
+    "precio_anterior": null,
+    "disponible": true,
+    "url": "/zapas/ghost16"
+  },
+  {
+    "nombre": "Clifton 9 HOKA",
+    "precio_actual": "129,95 €",
+    "precio_anterior": "154,95 €",
+    "disponible": true,
+    "url": "/zapas/clifton9"
+  },
+  {
+    "nombre": "Saucony Ride 17",
+    "precio_actual": "134,90 €",
+    "precio_anterior": "169,90 €",
+    "disponible": true,
+    "url": "/zapas/ride17"
+  },
+  {
+    "nombre": "Pegasus 41 Nike",
+    "precio_actual": "99,99 €",
+    "precio_anterior": "149,99 €",
+    "disponible": false,
+    "url": "/zapas/pegasus41"
+  }
+]

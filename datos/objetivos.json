@@ -1,0 +1,10 @@
+{
+  "descripcion": "Modelos que vigilamos. 'palabras' deben aparecer TODAS como palabra completa; 'excluir' descarta variantes que no queremos (GTX, packs...).",
+  "objetivos": [
+    {"modelo": "Asics Gel-Nimbus 26", "palabras": ["asics", "nimbus", "26"], "excluir": ["pack"], "precio_objetivo": 150.0},
+    {"modelo": "Brooks Ghost 16", "palabras": ["brooks", "ghost", "16"], "excluir": ["gtx", "pack"], "precio_objetivo": 120.0},
+    {"modelo": "Hoka Clifton 9", "palabras": ["hoka", "clifton", "9"], "excluir": ["pack"], "precio_objetivo": 130.0},
+    {"modelo": "Nike Pegasus 41", "palabras": ["nike", "pegasus", "41"], "excluir": ["pack"], "precio_objetivo": 110.0},
+    {"modelo": "Saucony Ride 17", "palabras": ["saucony", "ride", "17"], "excluir": ["pack"], "precio_objetivo": 135.0}
+  ]
+}
